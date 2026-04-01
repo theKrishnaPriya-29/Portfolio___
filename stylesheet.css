@@ -1,0 +1,165 @@
+html{
+    scroll-behavior: smooth;
+}
+*{
+    font-family: monospace;
+}
+body{
+    margin: 0;
+    background-color: #f0f8ff;
+    font-size: 15px;
+}
+header{
+    height: 100vh;
+    color: white;
+    background-color: lightblue;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+header a {
+    text-decoration: none;
+}
+
+
+h1{
+    font-size: 40px;
+    color: #222;
+}
+header h1{
+    color: white;
+    font-size: 50px;
+}
+.button{
+    height: 40px;
+    width: 140px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: white;
+    font-weight: bold;
+    transition: 0.3s;
+
+}
+.button:hover{
+    color: white;
+    background-color: #2196f3;
+    transform: scale(1.08);
+    box-shadow: 0 0 15px rgpa(0,0,0,0.2);
+}
+img{
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #2196f3;
+}
+main{
+    padding: 20px;
+
+}
+section{
+    height: 100vh;
+    padding: 60px 20px;
+    border: 1px solid grey;
+    border-radius: 20px;
+    margin-bottom: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   
+    align-items: center;       /* horizontal center */
+    text-align: center;
+    gap: 20px;
+}
+.submit{
+    height: 40px;
+    width: 140px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    background-color: #2196f3;
+    
+
+}
+.submit:hover{
+    
+    background-color: #1178cd;
+}
+input{
+    border-radius: 5px;
+    border: 1px solid lightgray;
+    height: 25px;
+}
+.fixedButton{
+    display: none;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    height: 70px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    color: white;
+    background-color: #2196f3;
+}
+.fixedButton:hover {
+    transform: scale(1.15);
+    transition: 0.3s;
+}
+
+footer{
+    height: 124px;
+    background-color: black;
+    color: lightgray;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    gap: 10px;
+}
+
+form input[type="text"],
+form input[type="email"] {
+    width: 100%;
+    padding: 8px;
+}
+
+form label {
+    font-weight: bold;
+}
+section {
+    animation: fadeIn 1s ease forwards;
+    opacity: 0;
+}
+
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+        transform: translateY(20px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+.project-table {
+    width: 80%;
+    border-collapse: collapse;
+    font-size: 18px;
+}
+
+.project-table th, .project-table td {
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+.project-table tr:hover {
+    background-color: #e3f2fd;
+}
